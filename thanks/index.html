@@ -15,7 +15,7 @@
 <style>
   :root {
     --paper: #F7F8F3; --rule: #CFDCC9; --ink: #172420; --ink-soft: #4E5C55;
-    --green: #1F6B4E; --highlight: #FFD93D; --red: #D9463B; --white: #FFFFFF;
+    --green: #1F6B4E; --mint: #BFECD3; --highlight: #FFD93D; --red: #D9463B; --white: #FFFFFF;
     --serif: "Newsreader", Georgia, serif;
     --sans: "Public Sans", "Helvetica Neue", Arial, sans-serif;
     --radius: 12px; --pill: 999px;
@@ -32,7 +32,7 @@
   .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .9rem 0; }
   .brand { display: inline-flex; align-items: center; gap: .6rem; font-family: var(--serif); font-weight: 700; font-size: 1.35rem; color: var(--ink); text-decoration: none; letter-spacing: -0.015em; }
   .brand-mark { width: 30px; height: 30px; display: block; }
-  main { flex: 1; display: flex; align-items: center; padding: 4rem 0 5rem; }
+  main { flex: 1; padding: 3.5rem 0 4.5rem; }
   .code { font-family: var(--serif); font-size: 1rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 .8rem; }
   h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.1; letter-spacing: -0.015em; margin: 0 0 1rem; max-width: 20ch; }
   mark { background: linear-gradient(to top, var(--highlight) 37%, transparent 37%); color: inherit; padding: 0 .1em; }
@@ -40,6 +40,18 @@
   .btn { display: inline-block; background: var(--green); color: var(--white); font-weight: 700; text-decoration: none; padding: .8rem 1.5rem; border-radius: var(--pill); border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
   .btn:hover { transform: translate(1px, 1px); box-shadow: 2px 2px 0 var(--ink); }
   .links { list-style: none; padding: 0; margin: 2.2rem 0 0; display: flex; flex-wrap: wrap; gap: 1.4rem; font-size: .95rem; }
+  .next { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem; margin: 2.4rem 0 0; }
+  .card { background: var(--white); border: 2px solid var(--ink); border-radius: var(--radius); box-shadow: 5px 5px 0 var(--mint); padding: 1.4rem 1.5rem 1.5rem; display: flex; flex-direction: column; align-items: flex-start; }
+  .card .kicker { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--mint); border: 2px solid var(--ink); border-radius: var(--pill); padding: .15rem .7rem; margin: 0 0 .8rem; }
+  .card h2 { font-family: var(--serif); font-weight: 700; font-size: 1.45rem; line-height: 1.2; margin: 0 0 .5rem; }
+  .card p { font-size: .98rem; color: var(--ink-soft); margin: 0 0 1.2rem; }
+  .card .btns { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin-top: auto; }
+  .card .small { font-size: .8rem; margin: .9rem 0 0; }
+  .btn-alt { background: var(--white); color: var(--ink); font: inherit; font-weight: 700; padding: .8rem 1.3rem; border-radius: var(--pill); border: 2px solid var(--ink); cursor: pointer; }
+  .btn-alt:hover { background: var(--paper); }
+  .start { margin: 2.6rem 0 0; }
+  .start h2 { font-family: var(--serif); font-size: 1.25rem; margin: 0 0 .4rem; }
+  .start ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; }
   .site-footer { border-top: 2px solid var(--rule); padding: 1.6rem 0 2.4rem; font-size: .85rem; color: var(--ink-soft); }
   a:focus-visible, .btn:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
   @media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }
@@ -101,13 +113,36 @@ src="https://www.facebook.com/tr?id=1109708365396498&ev=PageView&noscript=1"
     <h1>You're in. <mark>See you Wednesday.</mark></h1>
     <p class="lead">The Rent Roll lands in your inbox every Wednesday at 6:30&nbsp;a.m. Ontario rule changes, Landlord and Tenant Board news and the numbers that matter, in five minutes.</p>
     <p class="lead">One small favour: add The Rent Roll to your contacts, so the first issue doesn't end up in spam or a promotions tab.</p>
-    <a class="btn" href="/ontario-bill-60-changes/">Read what changed on September 21</a>
-    <ul class="links">
-      <li><a href="/">Back to The Rent Roll</a></li>
-      <li><a href="/#faq">FAQ</a></li>
-      <li><a href="/privacy/">Privacy Policy</a></li>
-      <li><a href="mailto:jc@therentroll.ca">jc@therentroll.ca</a></li>
-    </ul>
+    <div class="next">
+      <section class="card" aria-labelledby="n1-h">
+        <span class="kicker">Raising rent in 2027?</span>
+        <h2 id="n1-h">Make your N1 in a few minutes</h2>
+        <p>The 2027 guideline is 1.9%, and the N1 has to reach your tenant at least 90 days before the increase. EasyServe's free N1 generator fills in the form and checks the guideline math and the 90-day and 12-month rules.</p>
+        <div class="btns">
+          <a class="btn" href="https://easyserve.ca/generate-n1?utm_source=rentroll&amp;utm_medium=website&amp;utm_campaign=thanks">Try the free N1 generator</a>
+        </div>
+        <p class="small">EasyServe is from the team behind The Rent Roll.</p>
+      </section>
+      <section class="card" aria-labelledby="share-h">
+        <span class="kicker">Pass it on</span>
+        <h2 id="share-h">Know a landlord who'd want this?</h2>
+        <p>The Rent Roll is free and grows by word of mouth. If another landlord or property manager you know would find it useful, send it their way.</p>
+        <div class="btns">
+          <a class="btn" href="mailto:?subject=A%20free%20weekly%20email%20for%20Ontario%20landlords&amp;body=I%20just%20subscribed%20to%20The%20Rent%20Roll%2C%20a%20free%20weekly%20email%20for%20Ontario%20landlords%20and%20property%20managers.%20Five%20minutes%20every%20Wednesday%20on%20rule%20changes%2C%20Landlord%20and%20Tenant%20Board%20news%20and%20the%20numbers.%20Thought%20you'd%20find%20it%20useful%3A%0A%0Ahttps%3A%2F%2Fwww.therentroll.ca%2F">Send this to a landlord you know</a>
+          <button class="btn-alt" type="button" id="copy-link" hidden>Copy link</button>
+        </div>
+      </section>
+    </div>
+    <div class="start">
+      <h2>While you wait for Wednesday</h2>
+      <ul>
+        <li><a href="/forms/">Ontario N-forms, explained</a></li>
+        <li><a href="/rent-increases/guideline/">The 2027 rent increase guideline</a></li>
+        <li><a href="/ltb/">The LTB, explained</a></li>
+        <li><a href="/ontario-bill-60-changes/">What changed on September 21</a></li>
+        <li><a href="/resources/">Resources</a></li>
+      </ul>
+    </div>
   </div>
 </main>
 
@@ -117,6 +152,21 @@ src="https://www.facebook.com/tr?id=1109708365396498&ev=PageView&noscript=1"
     General information, not legal advice. Talk to a licensed paralegal or lawyer about your situation. &copy; 2026 The Rent Roll.
   </div>
 </footer>
+
+<script>
+// Copy the subscribe link, for people who share by text or chat instead of email.
+(function () {
+  var b = document.getElementById('copy-link');
+  if (!b || !navigator.clipboard) return;
+  b.hidden = false;
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText('https://www.therentroll.ca/').then(function () {
+      b.textContent = 'Link copied';
+      setTimeout(function () { b.textContent = 'Copy link'; }, 2500);
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
