@@ -124,6 +124,18 @@
   .ba strong { font-family: var(--serif); font-size: 1.25rem; }
   .ba .after { border-color: var(--ink); background: var(--paper-deep); }
 
+  .listing { background: var(--white); border: 2px solid var(--ink); border-radius: var(--radius); box-shadow: 6px 6px 0 var(--mint); padding: 1.3rem 1.4rem 1.4rem; max-width: 560px; margin: 1rem 0 2rem; }
+  .listing-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .7rem; }
+  .ltag { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; border: 2px solid var(--ink); border-radius: 999px; padding: .1rem .6rem; background: var(--mint); color: var(--ink); }
+  .ltag.paid { background: var(--highlight); }
+  .ltag.demo { background: var(--white); border-style: dashed; }
+  .listing h3 { font-family: var(--serif); font-size: 1.4rem; margin: 0 0 .25rem; }
+  .listing-meta { font-size: .92rem; color: var(--ink-soft); margin: 0 0 .7rem; }
+  .listing p { margin: 0 0 .8rem; }
+  .listing-facts { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; font-size: .9rem; }
+  .listing-facts li { margin: 0; }
+  .listing-facts li::before { content: "✓ "; color: var(--green); font-weight: 700; }
+  .listing-link { font-weight: 700; color: var(--green); }
   .regions { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem 1.6rem; margin: 1.2rem 0 1.4rem; }
   .region h3 { font-size: 1.05rem; margin: 0 0 .5rem; }
   .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .45rem; }
@@ -264,6 +276,7 @@ src="https://www.facebook.com/tr?id=1109708365396498&ev=PageView&noscript=1"
     <ol>
       <li><a href="#categories">Categories</a></li>
       <li><a href="#cities">Cities</a></li>
+      <li><a href="#sample-listing">What a listing looks like</a></li>
       <li><a href="#standards">How businesses are featured</a></li>
       <li><a href="#partner">Partner with The Rent Roll</a></li>
     </ol>
@@ -278,6 +291,17 @@ src="https://www.facebook.com/tr?id=1109708365396498&ev=PageView&noscript=1"
 <p>42 cities and towns: every Ontario municipality with at least 50,000 residents in the 2021 Census of Population (Statistics Canada), grouped by region.</p>
 <div class="regions"><div class="region"><h3>Toronto and Peel</h3><ul class="chips"><li>Toronto</li><li>Mississauga</li><li>Brampton</li><li>Caledon</li></ul></div><div class="region"><h3>York and Durham</h3><ul class="chips"><li>Markham</li><li>Vaughan</li><li>Richmond Hill</li><li>Newmarket</li><li>Aurora</li><li>Oshawa</li><li>Whitby</li><li>Ajax</li><li>Pickering</li><li>Clarington</li></ul></div><div class="region"><h3>Hamilton and Halton</h3><ul class="chips"><li>Hamilton</li><li>Burlington</li><li>Oakville</li><li>Milton</li><li>Halton Hills</li></ul></div><div class="region"><h3>Niagara</h3><ul class="chips"><li>St. Catharines</li><li>Niagara Falls</li><li>Welland</li></ul></div><div class="region"><h3>Waterloo Region, Guelph and Brantford</h3><ul class="chips"><li>Kitchener</li><li>Waterloo</li><li>Cambridge</li><li>Guelph</li><li>Brantford</li></ul></div><div class="region"><h3>Southwestern Ontario</h3><ul class="chips"><li>London</li><li>Windsor</li><li>Sarnia</li><li>Chatham-Kent</li><li>Norfolk County</li></ul></div><div class="region"><h3>Central Ontario</h3><ul class="chips"><li>Barrie</li><li>Peterborough</li><li>Kawartha Lakes</li></ul></div><div class="region"><h3>Eastern Ontario</h3><ul class="chips"><li>Ottawa</li><li>Kingston</li><li>Belleville</li></ul></div><div class="region"><h3>Northern Ontario</h3><ul class="chips"><li>Greater Sudbury</li><li>Thunder Bay</li><li>Sault Ste. Marie</li><li>North Bay</li></ul></div></div>
 <p class="src">Rules for landlords differ by city. Our <a href="/ontario/">Around the Province</a> guides cover licensing and by-laws in <a href="/ontario/toronto/">Toronto</a>, <a href="/ontario/ottawa/">Ottawa</a>, <a href="/ontario/waterloo/">Waterloo</a> and <a href="/ontario/london/">London</a>.</p>
+
+<h2 id="sample-listing">What a listing looks like</h2>
+<p>Each featured business gets a card like this one, shown under its category and every city it serves. This is a sample: the business is not real.</p>
+<article class="listing" aria-label="Sample listing">
+  <div class="listing-tags"><span class="ltag demo">Sample listing</span><span class="ltag paid">Sponsored listing</span></div>
+  <h3>Your Business Name</h3>
+  <p class="listing-meta"><strong>Plumbers</strong> &middot; Serves Hamilton, Burlington and Oakville</p>
+  <p>Licensed plumbing for rental properties: leaks, drains, water heaters and after-hours emergency calls, with photo reports sent to the owner or property manager after every job.</p>
+  <ul class="listing-facts"><li>Licensed and insured</li><li>Emergency service</li><li>Works with property managers</li></ul>
+  <a class="listing-link" href="/directory/#partner">Visit website</a>
+</article>
 
 <h2 id="standards">How businesses are featured</h2>
 <ul>
