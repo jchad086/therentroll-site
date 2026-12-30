@@ -13,6 +13,7 @@ No build step, no dependencies. Plain HTML with CSS inlined per page.
 index.html            Landing page (beehiiv signup embed, FAQ, JSON-LD)
 privacy/index.html    Privacy policy   -> /privacy
 terms/index.html      Terms of service -> /terms
+issues/               Past newsletter issues, one folder per send date -> /issues/YYYY-MM-DD/
 404.html              Branded not-found page
 brand/                Favicon and app icons
 og-image.png          1200x630 social card
