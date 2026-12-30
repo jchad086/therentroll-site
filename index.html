@@ -225,7 +225,7 @@
   .brand-mark { width: 28px; height: 28px; display: block; flex: none; }
   .nav { display: flex; gap: 1.5rem; align-items: center; }
   .nav a { text-decoration: none; color: var(--ink); font-weight: 500; font-size: .95rem; }
-  @media (max-width: 720px) { .nav a:not(.btn) { display: none; } }
+  @media (max-width: 920px) { .nav a:not(.btn) { display: none; } }
 
   .btn { display: inline-flex; align-items: center; justify-content: center; background: var(--green); color: var(--white) !important; font-family: var(--sans); font-weight: 700; font-size: 1.02rem; padding: .9rem 1.5rem; border: 2px solid var(--ink); border-radius: var(--pill); cursor: pointer; text-decoration: none; white-space: nowrap; box-shadow: 3px 3px 0 var(--ink); transition: transform .12s ease, box-shadow .12s ease, background .12s ease; }
   .btn:hover { background: var(--green-deep); transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--ink); }
@@ -322,6 +322,8 @@
   .sample .section-intro p { color: rgba(255,255,255,.8); }
   .sample .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
   @media (max-width: 900px) { .sample .wrap { grid-template-columns: 1fr; } }
+  .sample .sample-more { margin: 1.1rem 0 0; }
+  .sample .sample-more a { color: var(--white); font-weight: 700; }
   .sample .btn { background: var(--highlight); color: var(--ink) !important; }
   .sample .btn:hover { background: #FFE270; }
   .issue { background: var(--white); color: var(--ink); border: 2px solid var(--ink); border-radius: var(--radius); padding: 1.8rem 2rem; font-family: var(--serif); box-shadow: 8px 8px 0 var(--mint); }
@@ -405,6 +407,7 @@ src="https://www.facebook.com/tr?id=1109708365396498&ev=PageView&noscript=1"
     <nav class="nav" aria-label="Primary">
       <a href="#what-you-get">What you get</a>
       <a href="#sample-issue">Sample issue</a>
+      <a href="/issues/">Past issues</a>
       <a href="/directory/">Local directory</a>
       <a href="#faq">FAQ</a>
       <a class="btn small" href="#subscribe">Subscribe free</a>
@@ -493,6 +496,7 @@ src="https://www.facebook.com/tr?id=1109708365396498&ev=PageView&noscript=1"
         <h2 id="sample-title">What's in a typical issue: LTB rulings, rent numbers, deadlines</h2>
         <p>Five minutes on a Wednesday. Every item tells you what happened, whether it applies to you, and what to do about it. Zero doom-scrolling, zero ads pretending to be advice.</p>
         <a class="btn" href="#subscribe">Get the next issue</a>
+        <p class="sample-more"><a href="/issues/">Read past issues</a></p>
       </div>
       <article class="issue" aria-label="Sample issue of The Rent Roll">
         <div class="issue-head"><span>The Rent Roll · Issue 41</span><span>Wednesday, 6:31 AM</span></div>
@@ -631,6 +635,7 @@ src="https://www.facebook.com/tr?id=1109708365396498&ev=PageView&noscript=1"
         <li><a href="/rent-increases/">Rent increases</a></li>
         <li><a href="/resources/">Resources</a></li>
         <li><a href="/directory/">Local directory</a></li>
+        <li><a href="/issues/">Past issues</a></li>
         <li><a href="/about/">About</a></li>
         <li><a href="/ontario-bill-60-changes/">Ontario rental law changes, Sept&nbsp;21</a></li>
         <li><a href="/terms/">Terms of Service</a></li>
